@@ -1,0 +1,31 @@
+.section {
+  max-width: var(--page);
+  margin: 0 auto;
+  padding: var(--section) var(--gutter) 0;
+}
+
+.header { max-width: 720px; margin-bottom: clamp(40px, 6vw, 64px); }
+
+.kicker {
+  margin-bottom: 14px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: clamp(30px, 4.4vw, 48px);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.lead {
+  margin-top: 18px;
+  color: var(--text-muted);
+  font-size: clamp(16px, 1.6vw, 18px);
+  text-wrap: pretty;
+}
